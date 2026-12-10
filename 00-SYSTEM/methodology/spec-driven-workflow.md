@@ -19,9 +19,119 @@
 - Use explicit `TBD` markers for unresolved items; do not disguise uncertainty.
 - Requirements should be testable where possible.
 - Any approved scope change must be reflected in the spec and acceptance criteria.
+- A gate is not passed merely because its documents exist. Each criterion must be reviewed and explicitly approved by a human before proceeding.
 
 ## Approval gates
-- Gate A: brief and project goals approved.
-- Gate B: creative direction and experience concept approved.
-- Gate C: specification and technical plan approved.
-- Gate D: QA findings accepted and delivery approved.
+
+### Gate A — Brief and project goals
+
+**Purpose:** Confirm the project is worth pursuing and that its goals, context, and constraints are well enough understood to begin research and creative direction.
+
+**Required inputs:**
+- Completed `brief.md` using the brief template.
+- Stakeholder or client input if applicable.
+
+**Required deliverables:**
+- `brief.md` with no unresolved P0 unknowns.
+
+**Validation criteria:**
+- Business context is clear and accurately described.
+- Primary objective is defined and measurable or observable.
+- Audience is described with enough specificity to inform design decisions.
+- Known constraints (budget, timeline, platform, legal, technical) are documented.
+- In-scope and out-of-scope boundaries are explicitly stated.
+- All P0 unknowns have a resolution plan.
+
+**Exit conditions:**
+- All validation criteria are met.
+- No TBD items on critical requirements (objective, audience, primary action).
+
+**Human approval required:** Yes — explicit sign-off before beginning research or creative direction.
+
+---
+
+### Gate B — Creative direction and experience concept
+
+**Purpose:** Confirm the visual and experiential direction before writing detailed requirements. Prevents wasted specification work on an unapproved direction.
+
+**Required inputs:**
+- Gate A approved.
+- Research findings (audience, market, references).
+- Creative direction document with concept, visual principles, and reference analysis.
+- Experience architecture document with sitemap, section hierarchy, and user journeys.
+
+**Required deliverables:**
+- Approved creative direction document.
+- Approved experience architecture document.
+
+**Validation criteria:**
+- Creative direction is distinctive and appropriate to the project goals and audience.
+- References are analyzed by observable attributes — not merely listed as links.
+- Experience architecture shows page hierarchy, section order, and primary user journeys.
+- Mobile experience is explicitly addressed — not deferred to later.
+- Assets required by the direction are identified, with their source or production method noted.
+- No direction-level conflicts remain unresolved.
+
+**Exit conditions:**
+- Creative direction and experience architecture are approved in writing or recorded in the decision log.
+
+**Human approval required:** Yes — explicit sign-off before writing the specification.
+
+---
+
+### Gate C — Specification and technical plan
+
+**Purpose:** Confirm that requirements are complete, testable, and implementable before any code is written.
+
+**Required inputs:**
+- Gate B approved.
+- Completed `spec.md` with acceptance criteria for each section.
+- Completed `technical-plan.md` with stack, architecture, and implementation sequence.
+
+**Required deliverables:**
+- Approved `spec.md`.
+- Approved `technical-plan.md`.
+
+**Validation criteria:**
+- Every page section has stated acceptance criteria.
+- Motion and interactions are fully described (trigger, initial state, end state, timing, easing, reduced-motion behavior).
+- Responsive behavior is defined for all required breakpoints.
+- Asset production plan is complete — no assets are TBD that would block implementation.
+- Technical plan addresses performance targets, accessibility conformance, and deployment strategy.
+- No TBD items that would block implementation.
+- Implementation sequence is defined and agreed.
+
+**Exit conditions:**
+- Spec and technical plan are approved in writing.
+- Implementation sequence is confirmed.
+
+**Human approval required:** Yes — explicit sign-off before writing any production code.
+
+---
+
+### Gate D — QA and delivery
+
+**Purpose:** Confirm that the delivered result meets the approved requirements before final handoff.
+
+**Required inputs:**
+- Gate C approved.
+- Deployed build accessible at the production or staging URL.
+- Completed QA review comparing the build against each acceptance criterion in `spec.md`.
+- Completed `delivery-checklist.md` from `00-SYSTEM/checklists/`.
+
+**Required deliverables:**
+- QA report documenting the result for each acceptance criterion (pass / fail / accepted deviation).
+- Completed and signed-off delivery checklist.
+
+**Validation criteria:**
+- All acceptance criteria are met, or deviations are explicitly documented and accepted.
+- No critical functional, visual fidelity, or accessibility issues remain open.
+- Performance targets from the technical plan are met.
+- Repository is clean, documented, and contains no secrets or credentials.
+- Asset registry is complete and all licenses verified.
+
+**Exit conditions:**
+- All open issues are resolved or accepted.
+- Delivery checklist is signed off.
+
+**Human approval required:** Yes — explicit sign-off before closing the project and beginning archival.

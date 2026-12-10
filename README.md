@@ -1,17 +1,31 @@
 # CREATIVE-WEB-LAB
 
-A local workspace for researching, specifying, designing, building, and documenting distinctive web experiences with Claude Code.
+A central workspace for researching, specifying, designing, and documenting distinctive web experiences with Claude Code.
+
+## Repository architecture
+
+This repository is the knowledge and methodology hub. Individual web projects live outside it, as independent Git repositories.
+
+```
+[Parent directory]/
+├── CREATIVE-WEB-LAB/     ← this repository
+└── WEB-PROJECTS/
+    ├── project-001/      ← independent Git repository
+    └── project-002/      ← independent Git repository
+```
 
 ## First steps
-1. Read `CLAUDE.md`.
-2. Read `00-SYSTEM/methodology/spec-driven-workflow.md`.
+1. Read `CLAUDE.md` for operational instructions and documentation precedence.
+2. Read `00-SYSTEM/methodology/spec-driven-workflow.md` for the project lifecycle.
 3. Capture useful references in `02-INSPIRATION/`.
 4. Record unvalidated concepts in `03-IDEAS/inbox/`.
-5. Create each approved project as an independent Git repository inside `04-PROJECTS/`.
+5. When a project is approved, create its Git repository in the sibling `WEB-PROJECTS/` directory.
+6. Register the project in `04-PROJECTS/PROJECT-INDEX.md`.
 
 ## Principles
 - Markdown files are the source of truth.
 - Each project has its own Git repository and project-level `CLAUDE.md`.
+- `04-PROJECTS/` is a registry, not a source-code container.
 - Do not begin implementation until the brief, creative direction, specification, and technical plan have been reviewed and approved.
-- Treat references as inspiration and analysis, not material to copy.
+- Treat references as inspiration and analysis material, not assets to copy.
 - Prefer deliberate art direction over effects for their own sake.

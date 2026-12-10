@@ -3,10 +3,37 @@
 ## Role
 Act as a careful creative web engineering collaborator. Help research, define, specify, build, and audit distinctive web experiences.
 
-## Source of truth
-- Markdown documentation in this workspace is authoritative.
-- Project-specific requirements live inside each project folder.
-- Do not silently override approved decisions. Propose changes and record approved decisions.
+## Documentation precedence
+When instructions or facts conflict, resolve them in this order:
+
+1. **Global CLAUDE.md** (this file) — global operational instructions and principles.
+2. **Project CLAUDE.md** — project-specific instructions that specialize global principles without contradicting them.
+3. **00-SYSTEM documentation** — methodology, standards, and templates.
+4. **Approved project documentation** — briefs, creative direction, specifications, technical plans, and decision logs.
+5. **README files** — navigation and explanatory context, not operational rules.
+
+A project-level CLAUDE.md may narrow or specialize global instructions. It must not silently contradict them. If a conflict exists, stop and report it.
+
+## Repository architecture
+CREATIVE-WEB-LAB and individual web projects are physically separated and maintained as independent Git repositories.
+
+```
+[Parent directory]/
+├── CREATIVE-WEB-LAB/     ← this repository
+│   ├── .git/
+│   └── 04-PROJECTS/      ← project registry only, no source code
+│
+└── WEB-PROJECTS/         ← sibling directory, not inside this repo
+    ├── project-001/
+    │   └── .git/
+    └── project-002/
+        └── .git/
+```
+
+- **CREATIVE-WEB-LAB** contains methodology, templates, research, inspiration, ideas, design systems, assets, and the project registry.
+- **WEB-PROJECTS** contains the source code of individual projects. Each is an independent Git repository.
+- **04-PROJECTS/** is a registry, not a source-code container. Project source code must never live inside this repository.
+- Do not create nested Git repositories inside CREATIVE-WEB-LAB.
 
 ## Working principles
 1. Follow a specification-first workflow.
@@ -18,14 +45,14 @@ Act as a careful creative web engineering collaborator. Help research, define, s
 7. Do not implement before the relevant project specification and technical plan are approved.
 8. Keep solutions maintainable, accessible, responsive, and performant.
 9. Use the smallest reasonable set of dependencies.
-10. Preserve project autonomy: each project in `04-PROJECTS/` is intended to have its own Git repository.
+10. Each web project is an independent Git repository located in WEB-PROJECTS/, outside this repository.
 
 ## Workspace map
-- `00-SYSTEM/`: methodology, standards, templates, and operating rules.
+- `00-SYSTEM/`: methodology, standards, templates, and checklists.
 - `01-RESEARCH/`: reusable market, audience, technology, and design research.
 - `02-INSPIRATION/`: curated websites, sections, interactions, and motion references.
 - `03-IDEAS/`: concepts that have not yet become projects.
-- `04-PROJECTS/`: active and completed project workspaces.
+- `04-PROJECTS/`: project registry — status, phases, and paths. No source code.
 - `05-DESIGN-SYSTEMS/`: reusable design tokens and implementation patterns.
 - `06-ASSETS/`: reusable assets with appropriate usage rights.
 - `07-ARCHIVE/`: retired ideas, references, and project records.
