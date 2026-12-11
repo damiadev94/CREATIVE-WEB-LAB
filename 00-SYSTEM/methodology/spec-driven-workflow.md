@@ -3,7 +3,7 @@
 ## Lifecycle
 1. Intake: capture the idea, business context, goals, constraints, and available materials. When brand work is required (new brand or unclear positioning), activate the Brand Strategy Process (`00-SYSTEM/methodology/brand-strategy-process.md`) within this stage and produce a Brand Brief before proceeding.
 2. Research: investigate audience, market, competitors, references, and relevant technical approaches. Internal knowledge retrieval (`00-SYSTEM/methodology/knowledge-retrieval.md`) always precedes external research. External research is activated only when the workspace has insufficient or outdated information for a specific decision (`00-SYSTEM/methodology/external-research-protocol.md`).
-3. Creative direction: define the concept, visual language, reference rationale, and experience principles. If brand strategy work was conducted, the Brand Brief must be substantively complete before creative direction begins.
+3. Creative direction: explore, develop, and approve the creative experience concept. Activate the Creative Experience Director capability to detect scope, retrieve relevant internal references, explore differentiated directions, develop the selected concept, evaluate it technically and creatively, and prepare the implementation handoff. The workflow must scale to the actual request — a focused creative task does not require the full website lifecycle. See `00-SYSTEM/methodology/creative-experience-process.md` for the complete process. If brand strategy work was conducted, the Brand Brief must be substantively complete before creative direction begins.
 4. Experience architecture: define page structure, content hierarchy, navigation, and interaction model.
 5. Specification: document requirements, content, visuals, motion, responsive behavior, assets, and acceptance criteria.
 6. Technical planning: select architecture, stack, components, integrations, and implementation approach.
@@ -63,12 +63,13 @@
 - Experience architecture document with sitemap, section hierarchy, and user journeys.
 
 **Required deliverables:**
-- Approved creative direction document.
+- Approved creative direction document (using `00-SYSTEM/templates/creative-concept-template.md` or equivalent).
 - Approved experience architecture document.
 
 **Validation criteria:**
 - Creative direction is distinctive and appropriate to the project goals and audience.
 - References are analyzed by observable attributes — not merely listed as links.
+- Creative concepts are marked APPROVED, not merely PROPOSED or SELECTED.
 - Experience architecture shows page hierarchy, section order, and primary user journeys.
 - Mobile experience is explicitly addressed — not deferred to later.
 - Assets required by the direction are identified, with their source or production method noted.

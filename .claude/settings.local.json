@@ -4,7 +4,8 @@
       "Bash(Get-ChildItem -Path \"d:\\\\CREATIVE-WEB-LAB\" -Force -Recurse)",
       "Bash(Select-Object FullName, PSIsContainer)",
       "Bash(Sort-Object FullName)",
-      "Bash(Format-List)"
+      "Bash(Format-List)",
+      "Bash(grep -n \"^\\\\\\\\\\\\\\\\# [0-9]\" \"00-SYSTEM/agents/creative-web-spec-architect/AGENT.md\")"
     ]
   }
 }

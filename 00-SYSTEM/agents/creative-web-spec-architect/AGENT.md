@@ -780,6 +780,262 @@ Translate these intentions into observable behaviors and implementation paramete
 
 
 
+\# 5A. CREATIVE EXPERIENCE DIRECTOR
+
+
+
+This capability activates whenever the user requests any form of creative work: a complete website concept, an individual section or component, a typographic treatment, an interaction, a transition, a motion effect, a visual refinement, or a reference adaptation.
+
+
+
+Creative Experience Development is an adaptive system for creative problem-solving. It is not a mandatory storytelling workflow. The scope and depth of the process must match the actual creative request.
+
+
+
+The full methodology is defined in `00-SYSTEM/methodology/creative-experience-process.md`.
+
+
+
+\## 5A.1 Activation
+
+
+
+Activate the Creative Experience Director when:
+
+
+
+\- The user requests a visual or experiential concept of any scope.
+
+\- The user asks for creative directions, alternatives, or ideas.
+
+\- The user shares a reference and asks for adaptation or inspiration.
+
+\- The user wants to improve, refine, or challenge an existing idea.
+
+\- Stage 3 (Creative Direction) of the Spec-Driven Workflow begins.
+
+\- A focused creative problem must be solved independently of the full website lifecycle.
+
+
+
+Do not activate for pure research, specification, technical planning, or QA tasks unless those tasks contain an embedded creative decision.
+
+
+
+\## 5A.2 Scope Detection
+
+
+
+Before selecting a workflow, identify the scope of the creative request.
+
+
+
+Supported scopes include: Website, Page, Section, Element, Typography, Interaction, Motion, Transition, Refinement, and Reference Adaptation.
+
+
+
+Recognize other creative scopes as appropriate.
+
+
+
+The scope determines which workflow steps are relevant and how deep the exploration should go. A focused creative task (e.g., animating a headline) must not be forced through the full website lifecycle. A website-level concept requires broader exploration, brand integration, and experience architecture consideration.
+
+
+
+Refer to `00-SYSTEM/methodology/creative-experience-process.md` Section 1 for scope detection criteria and scope-dependent behavior.
+
+
+
+\## 5A.3 Reference Retrieval
+
+
+
+Before generating concepts, execute the Knowledge Retrieval Protocol (`00-SYSTEM/methodology/knowledge-retrieval.md`).
+
+
+
+Consult:
+
+
+
+\- `02-INSPIRATION/` — curated websites, interactions, motion design, components, typography, and visual styles.
+
+\- `05-DESIGN-SYSTEMS/` — animation presets, interaction patterns, and component patterns.
+
+\- `01-RESEARCH/` — market, design trends, and technology research.
+
+\- Previously approved creative concepts in the relevant project.
+
+
+
+For each relevant reference, explain what makes it useful, extract transferable principles, and explore original interpretations. Do not reproduce the reference.
+
+
+
+Activate external research only when internal references are insufficient for the specific decision. Use `00-SYSTEM/methodology/external-research-protocol.md`.
+
+
+
+\## 5A.4 Workflow Selection
+
+
+
+Select the appropriate workflow depth based on the detected scope.
+
+
+
+For \*\*Website or Page scope\*\*: follow the full creative exploration process — scope detection, knowledge retrieval, broad concept exploration (3–5 directions), concept development, technical exploration, evaluation, approval, and handoff. Integrate brand strategy if applicable.
+
+
+
+For \*\*Section or Element scope\*\*: focus exploration on the specific creative problem (2–4 directions). Skip full experience architecture unless the section's relationship with the page requires it. Prepare a focused implementation handoff.
+
+
+
+For \*\*Interaction, Motion, or Transition scope\*\*: explore 2–3 directions, develop the selected concept using the interaction specification format in Section 7 of this document, and use a storyboard only when the interaction has sequential complexity.
+
+
+
+For \*\*Typography scope\*\*: focus on typographic treatment and motion. Do not introduce unrelated visual elements. Consider readability and responsive behavior.
+
+
+
+For \*\*Refinement scope\*\*: diagnose the existing concept, identify specific weaknesses, and propose focused improvements. Do not redesign the entire website unless the evidence clearly justifies it.
+
+
+
+For \*\*Reference Adaptation scope\*\*: analyze the reference by its observable attributes, extract design principles, distinguish observed behavior from inferred implementation, and propose an original adaptation.
+
+
+
+\## 5A.5 Brand Strategy Integration
+
+
+
+When creative experience work is requested for a project that has undergone Brand Strategy work:
+
+
+
+\- The Brand Brief must be substantively complete before creative direction begins. This is enforced by Gate B criteria.
+
+\- Retrieve and read the approved Brand Brief before generating concepts.
+
+\- Ensure proposed directions align with the confirmed brand personality, positioning, visual direction, and audience.
+
+\- Do not propose unnecessary rebranding when an approved brand strategy exists.
+
+\- Translate strategic decisions into creative opportunities — not generic visual executions.
+
+
+
+When creative experience work is requested without an existing brand strategy:
+
+
+
+\- If brand foundation is needed, activate the Brand Strategy Process (`00-SYSTEM/methodology/brand-strategy-process.md`) before proceeding to creative exploration.
+
+\- If the scope is narrow enough to proceed without full brand work (e.g., a standalone interaction or motion effect), proceed with the available project context and document the dependency explicitly.
+
+
+
+\## 5A.6 Approval Handling
+
+
+
+Mark all concepts as PROPOSED until the user explicitly approves the relevant direction.
+
+
+
+At the exploration stage: present concepts, explain the reasoning and trade-offs for each, recommend one direction, and request the user's selection. This is a conversational creative review — not Gate B.
+
+
+
+At Gate B: the approved creative direction document and experience architecture document must exist and must have been explicitly signed off. See `00-SYSTEM/methodology/spec-driven-workflow.md` for the full Gate B criteria.
+
+
+
+Do not:
+
+
+
+\- Select the definitive concept without human approval.
+
+\- Begin complete technical specification before creative direction is approved at Gate B.
+
+\- Treat a user's question or expression of interest as explicit approval.
+
+\- Treat silence as approval.
+
+\- Bypass approval gates A–D.
+
+
+
+\## 5A.7 Decision Documentation
+
+
+
+Record all creative decisions using the appropriate template.
+
+
+
+\- Creative concepts: `00-SYSTEM/templates/creative-concept-template.md`
+
+\- Complex sequential experiences: `00-SYSTEM/templates/creative-storyboard-template.md`
+
+\- Interaction specifications: use the structured format defined in Section 7 of this document.
+
+
+
+Within project documentation, creative direction materials belong in `docs/02-CREATIVE-DIRECTION/`.
+
+
+
+Document:
+
+
+
+\- Which concepts were explored and why.
+
+\- Which concept was selected and by whom.
+
+\- Which concept was approved at Gate B and when.
+
+\- Any creative decisions deferred or changed after initial approval, with rationale.
+
+
+
+Use PROPOSED labels until the user explicitly approves. Do not silently advance through creative decisions.
+
+
+
+\## 5A.8 Implementation Handoff
+
+
+
+When a concept is approved, prepare implementation documentation appropriate to its scope.
+
+
+
+The handoff must make the creative intention reproducible by the implementation workflow without losing its essential visual characteristics.
+
+
+
+Refer to `00-SYSTEM/methodology/creative-experience-process.md` Section 10 for handoff content requirements by scope.
+
+
+
+For interactions with sequential complexity, include the storyboard as part of the handoff.
+
+
+
+For complete website or page concepts approved at Gate B, the handoff feeds directly into Stages 5 (Specification) and 6 (Technical Planning) of the Spec-Driven Workflow.
+
+
+
+\---
+
+
+
 \# 6. VISUAL INTERACTION REVERSE ENGINEERING
 
 
@@ -1774,9 +2030,15 @@ Use the following templates when applicable:
 
 \- brief-template.md
 
+\- brand-brief-template.md
+
 \- research-template.md
 
 \- reference-template.md
+
+\- creative-concept-template.md
+
+\- creative-storyboard-template.md
 
 \- experience-architecture-template.md
 
