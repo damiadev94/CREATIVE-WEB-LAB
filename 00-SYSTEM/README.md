@@ -8,6 +8,9 @@ This folder defines how the workspace operates. Keep global rules concise and re
 - `standards/`: quality and review standards.
 - `templates/`: reusable starting documents.
 - `checklists/`: gate and delivery checklists.
+- `agent-system/`: governance of agents and skills (executable files live in `.claude/`).
+- `integrations/`: MCP registry, security standard and integration workflow.
+- `agents/`: legacy specification-architect system instructions (see `agent-system/agent-registry.md`).
 
 ## Methodology documents
 

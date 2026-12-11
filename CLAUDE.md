@@ -56,6 +56,15 @@ CREATIVE-WEB-LAB and individual web projects are physically separated and mainta
 - `05-DESIGN-SYSTEMS/`: reusable design tokens and implementation patterns.
 - `06-ASSETS/`: reusable assets with appropriate usage rights.
 - `07-ARCHIVE/`: retired ideas, references, and project records.
+- `.claude/`: executable Claude Code configuration - `agents/` and `skills/`.
+
+## Agents, skills and MCP
+- Agents live in `.claude/agents/`; skills live in `.claude/skills/<name>/SKILL.md`. Governance, registries and standards live in `00-SYSTEM/agent-system/`. Read `architecture.md` there before selecting or adding any.
+- Select by project phase and approved gate, one agent per responsibility; agents are optional per project. If the required gate is not approved, produce specification work only.
+- Skills are reusable and project-independent. Project facts stay in project documents.
+- Agent and skill output is PROPOSED until a human approves it. Agents never approve gates or make consequential creative, technology or budget decisions.
+- MCP servers are governed in `00-SYSTEM/integrations/`. None is trusted by default; none may be installed or added to `.mcp.json` unless Approved in `mcp-registry.md`. Never store credentials in this repository.
+- External skills are not trusted by default (see `00-SYSTEM/agent-system/skill-development-standard.md`).
 
 ## How to work
 - First identify the current task and its phase.

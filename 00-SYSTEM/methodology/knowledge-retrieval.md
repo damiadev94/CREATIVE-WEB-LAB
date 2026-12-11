@@ -39,7 +39,7 @@ The following table defines which workspace folders to consult for each type of 
 | Market, audience, or sector research | `01-RESEARCH/markets/` | `01-RESEARCH/competitors/` |
 | Competitor or reference site analysis | `01-RESEARCH/competitors/` | `02-INSPIRATION/websites/` |
 | Conversion patterns or UX patterns | `01-RESEARCH/conversion-patterns/` | — |
-| Technology or implementation research | `01-RESEARCH/technologies/` | `05-DESIGN-SYSTEMS/component-patterns/` |
+| Technology or implementation research | `01-RESEARCH/technologies/` (3D web: `technologies/3d-web/`) | `05-DESIGN-SYSTEMS/component-patterns/` |
 | Design trends | `01-RESEARCH/design-trends/` | — |
 | Lessons from past projects | `07-ARCHIVE/` | `04-PROJECTS/PROJECT-INDEX.md` |
 | Available reusable assets | `06-ASSETS/` | — |
