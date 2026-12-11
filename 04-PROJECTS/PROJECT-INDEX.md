@@ -8,7 +8,7 @@ Central registry for all web projects. Update this file when a project is create
 
 | ID | Name | Type | Description | Local path | GitHub | Deployment | Status | Phase | Last updated | Notes |
 |----|------|------|-------------|------------|--------|-----------|--------|-------|--------------|-------|
-| — | — | — | No active projects | — | — | — | — | — | 2026-12-10 | — |
+| P-001 | COTA | Conceptual / Portfolio | Specialty coffee brand — single origin, cartographic identity | `04-PROJECTS/P-001-cota/` | TBD | TBD | Active | Specification | 2026-12-11 | Fully fictional brand. Spec complete, ready for development in WEB-PROJECTS/cota |
 
 ---
 
