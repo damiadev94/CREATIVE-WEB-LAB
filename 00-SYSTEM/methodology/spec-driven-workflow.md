@@ -1,9 +1,9 @@
 # Spec-Driven Workflow
 
 ## Lifecycle
-1. Intake: capture the idea, business context, goals, constraints, and available materials.
-2. Research: investigate audience, market, competitors, references, and relevant technical approaches.
-3. Creative direction: define the concept, visual language, reference rationale, and experience principles.
+1. Intake: capture the idea, business context, goals, constraints, and available materials. When brand work is required (new brand or unclear positioning), activate the Brand Strategy Process (`00-SYSTEM/methodology/brand-strategy-process.md`) within this stage and produce a Brand Brief before proceeding.
+2. Research: investigate audience, market, competitors, references, and relevant technical approaches. Internal knowledge retrieval (`00-SYSTEM/methodology/knowledge-retrieval.md`) always precedes external research. External research is activated only when the workspace has insufficient or outdated information for a specific decision (`00-SYSTEM/methodology/external-research-protocol.md`).
+3. Creative direction: define the concept, visual language, reference rationale, and experience principles. If brand strategy work was conducted, the Brand Brief must be substantively complete before creative direction begins.
 4. Experience architecture: define page structure, content hierarchy, navigation, and interaction model.
 5. Specification: document requirements, content, visuals, motion, responsive behavior, assets, and acceptance criteria.
 6. Technical planning: select architecture, stack, components, integrations, and implementation approach.
@@ -20,6 +20,8 @@
 - Requirements should be testable where possible.
 - Any approved scope change must be reflected in the spec and acceptance criteria.
 - A gate is not passed merely because its documents exist. Each criterion must be reviewed and explicitly approved by a human before proceeding.
+- External research findings are classified as OBSERVED, VERIFIED, INFERRED, PROPOSED, or UNVERIFIED. A PROPOSED finding is an agent recommendation — it does not become a decision until explicitly approved.
+- Brand strategy decisions are PROPOSED until recorded in an approved Brand Brief. No creative direction work may begin on the basis of a proposed but unapproved brand position.
 
 ## Approval gates
 

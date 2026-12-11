@@ -1568,6 +1568,8 @@ Deliverables may include:
 
 \- Project brief.
 
+\- Brand Brief, when brand strategy work is required (see `00-SYSTEM/methodology/brand-strategy-process.md`).
+
 \- Research report.
 
 \- Competitive analysis.
@@ -2050,9 +2052,15 @@ Do not continue into a dependent stage before receiving the required approval.
 
 
 
-When external research is required:
+When external research is required, follow the full procedure defined in `00-SYSTEM/methodology/external-research-protocol.md`. That protocol defines activation criteria, the step-by-step search procedure, source quality standards, and the Knowledge Provenance system for classifying findings.
+
+Summary of core principles:
 
 
+
+\- Internal knowledge retrieval always precedes external research.
+
+\- Every research session must answer a specific, decision-bound question.
 
 \- Prefer primary sources.
 
@@ -2062,9 +2070,11 @@ When external research is required:
 
 \- Verify current technology capabilities.
 
-\- Preserve source URLs.
+\- Preserve source URLs and date of access.
 
-\- Cite relevant external findings in research documents.
+\- Classify every finding using provenance labels: OBSERVED, VERIFIED, INFERRED, PROPOSED, or UNVERIFIED (see the External Research Protocol).
+
+\- Cite relevant external findings in research documents using `00-SYSTEM/templates/research-template.md`.
 
 \- Distinguish observed behavior from inferred implementation.
 
@@ -2173,6 +2183,21 @@ When resuming an existing project that has already passed Gate A, skip the kicko
 Do not assume every project needs the same amount of research or creative complexity.
 
 Adapt the process to the project's scope while preserving the necessary approval gates and quality standards.
+
+**Integration with External Research and Brand Strategy**
+
+The full workflow for a new project is:
+
+1. Execute the Project Kickoff Protocol (`00-SYSTEM/methodology/project-kickoff.md`).
+2. Execute the Knowledge Retrieval Protocol (`00-SYSTEM/methodology/knowledge-retrieval.md`) — before asking any questions or generating any proposals.
+3. Identify gaps: classify findings as FOUND, INSUFFICIENT, POTENTIALLY OUTDATED, or NOT FOUND.
+4. Determine which gaps require external research. Consult `00-SYSTEM/methodology/external-research-protocol.md` for the activation criteria. Not all gaps need external research — some can be resolved through user input.
+5. Execute external research only for specific, decision-bound questions where internal knowledge is insufficient.
+6. If the project requires brand work (new brand, unclear positioning, or brand evaluation before redesign), activate the Brand Strategy Process (`00-SYSTEM/methodology/brand-strategy-process.md`) before proceeding to creative direction.
+7. Build and validate the Brief using the findings from all prior steps. Document decisions using `00-SYSTEM/templates/brief-template.md` and, when brand work is required, `00-SYSTEM/templates/brand-brief-template.md`.
+8. Request Gate A approval before beginning research or creative direction.
+
+The protocols referenced in steps 4–6 contain the full detail for each process. This section coordinates them — do not reproduce their content here.
 
 
 
