@@ -20,6 +20,7 @@ When to activate; Required inputs; Procedure; Technical standards; Quality check
 ## Agent format (Claude Code)
 - Location: `.claude/agents/<agent-name>.md`, YAML frontmatter with `name`, `description`, `tools`; body is the system prompt. `model` is omitted to inherit.
 - `description` says when to delegate and what is out of scope.
+- `skills`: optional YAML list of skill names (directory names under `.claude/skills/`). Listed skills are preloaded at startup with their full content, so list only skills the agent needs on every run; keep others discoverable instead. Do not also instruct the agent to "load" a preloaded skill. Do not list `Skill` in `tools` for preloading. Verified against the official sub-agents documentation (code.claude.com/docs/en/sub-agents) on 2026-12-11 through a documentation-reading helper; confirm exact wording on the live page. Not confirmed there: whether preloading works when `Skill` is omitted from `tools`, and whether preloaded skills must live under `.claude/skills/`. Skills with `disable-model-invocation: true` cannot be preloaded (reported, not confirmed).
 - Tools: grant the minimum. No `Bash` unless the agent must run commands; no write tools for read-only reviewers.
 - Required body sections: Purpose, Scope, Responsibilities, Inputs, Outputs, Workflow, Constraints, Quality criteria, Handoff conditions.
 - No overlapping responsibilities: check `agent-registry.md` before adding.
@@ -28,8 +29,8 @@ When to activate; Required inputs; Procedure; Technical standards; Quality check
 1. Propose (state need, overlap check, existing capability search).
 2. Draft in `.claude/`.
 3. Register in the relevant registry in the same commit.
-4. Review by a human; status moves Draft -> Reviewed -> Active.
-5. Exercise on a real task; record issues; revise.
+4. Review by a human; status moves Draft -> Reviewed -> Active. Moving to Active also requires an evaluation per `evaluations/evaluation-standard.md`.
+5. Evaluate (`evaluations/`); use a real project task only with explicit human authorization; record issues; revise.
 6. Retire by marking Deprecated in the registry; move to `07-ARCHIVE/` when removed.
 
 ## Validation checklist

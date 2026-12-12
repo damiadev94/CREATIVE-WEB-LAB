@@ -51,3 +51,22 @@ No export tested; extension support and compression tooling versions not verifie
 1. Choose compression only after verifying runtime decoder support and measuring benefit.
 2. Validate every asset with the `asset-production` checklist.
 3. Do not enable Blender MCP until Approved in `00-SYSTEM/integrations/mcp-registry.md`; manual Blender work is the default.
+
+## Verification register
+
+### Source register
+| # | Source | Official URL (expected, not yet opened) | Accessed | Version/release | Claim supported | Status |
+|---|--------|------|----------|-----------------|-----------------|--------|
+| S1 | Khronos glTF 2.0 specification | https://registry.khronos.org/glTF/ | Not accessed | TBD | glTF/GLB structure, PBR materials, extensions | Not accessed |
+| S2 | Blender manual - glTF 2.0 add-on | https://docs.blender.org/manual/en/latest/ | Not accessed | TBD | Export options and supported material subset | Not accessed |
+| S3 | Three.js loader documentation | https://threejs.org/docs/ | Not accessed | TBD | GLTFLoader and decoder requirements | Not accessed |
+
+### Claims requiring primary-source verification
+| ID | Claim (location) | Needs | Current tag |
+|----|------------------|-------|-------------|
+| C1 | GLB is a single binary container; glTF is JSON plus resources (glTF/GLB) | S1 | UNVERIFIED |
+| C2 | Only a subset of Blender shader nodes exports (Blender) | S2 | UNVERIFIED |
+| C3 | Draco/meshopt/texture compression need runtime decoders (Optimization) | S1, S3 | UNVERIFIED |
+| C4 | GPU texture compression support varies by device (Optimization) | S1, S3 | UNVERIFIED |
+
+Assumptions: none beyond those tagged above. Deprecated information: none identified (not checked).

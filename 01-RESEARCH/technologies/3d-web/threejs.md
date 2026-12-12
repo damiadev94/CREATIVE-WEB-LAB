@@ -43,7 +43,7 @@ Large ecosystem and examples; loaders for glTF; works without a UI framework; fi
 ### When not to use
 > **Type:** Recommendation. **Provenance:** PROPOSED.
 
-- Content is flat, editorial or SVG-appropriate (see P-001 decision).
+- Content is flat, editorial or SVG-appropriate. (Example, historical and project-specific: the approved P-001 COTA v1.0 technical plan chose SVG for its 2D cartographic elements. This is not a global rule, and any later COTA direction is exploratory until approved in its own decision register.)
 - A pre-rendered video or image sequence achieves the same effect with less risk.
 - Target audience relies on low-power devices or constrained bandwidth and no fallback is acceptable.
 - Timeline or budget lacks room for testing on real devices.
@@ -63,3 +63,21 @@ Treat Three.js as a justified, budgeted choice. Pin the version and verify API a
 1. Evaluate 3D need via `3d-web-experience` before selecting Three.js.
 2. Define budgets before building (see `webgl-performance.md`).
 3. Plan HTML equivalents and fallbacks for meaningful canvas content.
+
+## Verification register
+
+### Source register
+| # | Source | Official URL (expected, not yet opened) | Accessed | Version/release | Claim supported | Status |
+|---|--------|------|----------|-----------------|-----------------|--------|
+| S1 | Three.js documentation and manual | https://threejs.org/docs/ | Not accessed | TBD | Renderer, scene graph, loaders, disposal, API stability | Not accessed |
+| S2 | Three.js repository releases | https://github.com/mrdoob/three.js | Not accessed | TBD | Release/version information, WebGPU status | Not accessed |
+
+### Claims requiring primary-source verification
+| ID | Claim (location) | Needs | Current tag |
+|----|------------------|-------|-------------|
+| C1 | Scene graph, renderer and loaders exist as described (What it is) | S1 | UNVERIFIED |
+| C2 | WebGL is the main backend; WebGPU path status (README, fit) | S1, S2 | UNVERIFIED |
+| C3 | API changes between releases (Limitations) | S2 | UNVERIFIED |
+| C4 | Resource disposal is manual (webgl-performance, skill) | S1 | UNVERIFIED |
+
+Assumptions: none beyond those tagged above. Deprecated information: none identified (not checked).

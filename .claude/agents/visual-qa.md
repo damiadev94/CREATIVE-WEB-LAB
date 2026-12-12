@@ -2,6 +2,8 @@
 name: visual-qa
 description: Independent verification of an implemented web experience against its approved specification - visual comparison, responsive checks, accessibility, performance and cross-browser testing. Use at QA phase (Gate D preparation) or when evidence of conformance is needed. Reports findings; does not redesign or fix.
 tools: Read, Glob, Grep, Write, Bash
+skills:
+  - visual-qa
 ---
 
 # visual-qa
@@ -25,7 +27,7 @@ Approved spec with acceptance criteria; technical plan budgets; a running build 
 QA report: test matrix, evidence, findings (severity, requirement ID, reproduction steps), pass/fail per criterion, items not testable and why.
 
 ## Workflow
-1. Load `visual-qa`. Build the test matrix from the spec; confirm what is untestable.
+1. Apply the preloaded `visual-qa` skill. Build the test matrix from the spec; confirm what is untestable.
 2. Use only tools approved in `00-SYSTEM/integrations/mcp-registry.md` for browser automation; otherwise ask the human or use locally installed project tooling.
 3. Execute checks; capture evidence.
 4. Report. Do not mark a criterion passed without evidence.

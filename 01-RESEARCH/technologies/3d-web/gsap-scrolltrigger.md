@@ -24,10 +24,10 @@ GSAP is a general animation engine (tweens and timelines) that can animate DOM, 
 
 Because GSAP can tween numeric properties on any object, it can drive Three.js camera or object properties from scroll. The canvas keeps its own render loop; coordinate so values updated by GSAP are read on render and invalidation (for on-demand rendering) is requested when they change.
 
-### Project precedent
-> **Type:** Observation. **Provenance:** OBSERVED (project files). **Source:** `04-PROJECTS/P-001-cota/decision-register.md` DR-020, `technical-plan.md`.
+### Project precedent (historical, project-specific)
+> **Type:** Observation. **Provenance:** OBSERVED (project files). **Source:** `04-PROJECTS/P-001-cota/decision-register.md` DR-020, `technical-plan.md` v1.0 (Approved).
 
-P-001 uses GSAP + ScrollTrigger for SVG and scroll reveals with `gsap.context()` cleanup and reduced-motion handling. Reuse that pattern before inventing a new one.
+P-001 COTA's approved technical plan uses GSAP + ScrollTrigger for SVG and scroll reveals with `gsap.context()` cleanup and reduced-motion handling. It is a reference pattern, not a global requirement. A different (3D-oriented) COTA direction is exploratory and unapproved; if adopted, COTA's decision register, not this document, records it.
 
 ### License
 > **Type:** Sourced fact. **Provenance:** UNVERIFIED. **Confidence:** Low-Medium.
@@ -54,3 +54,22 @@ No primary-source verification; license terms and current API not confirmed.
 1. Verify license and API against official docs when starting a project.
 2. Always provide a `prefers-reduced-motion` path.
 3. Follow `motion-design` skill for lifecycle and performance standards.
+
+## Verification register
+
+### Source register
+| # | Source | Official URL (expected, not yet opened) | Accessed | Version/release | Claim supported | Status |
+|---|--------|------|----------|-----------------|-----------------|--------|
+| S1 | GSAP documentation | https://gsap.com/docs/v3/ | Not accessed | TBD | Core tweens/timelines, ScrollTrigger, React usage | Not accessed |
+| S2 | GSAP licensing page | https://gsap.com/licensing/ | Not accessed | TBD | Current license terms, plugin availability | Not accessed |
+| S3 | GSAP releases/changelog | https://gsap.com/docs/v3/ | Not accessed | TBD | Version information | Not accessed |
+
+### Claims requiring primary-source verification
+| ID | Claim (location) | Needs | Current tag |
+|----|------------------|-------|-------------|
+| C1 | GSAP can tween arbitrary object properties (Fit with 3D) | S1 | UNVERIFIED |
+| C2 | ScrollTrigger scrub/pin and refresh behavior (Limitations) | S1 | UNVERIFIED |
+| C3 | Current GSAP license terms incl. plugins (License) | S2 | UNVERIFIED |
+| C4 | `gsap.context()` is the recommended React cleanup pattern (project precedent) | S1 | UNVERIFIED |
+
+Assumptions: none beyond those tagged above. Deprecated information: none identified (not checked).

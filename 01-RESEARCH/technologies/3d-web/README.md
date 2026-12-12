@@ -18,6 +18,20 @@ Reusable technical research on 3D and scroll-driven web experiences. Global scop
 | `webgl-performance.md` | WebGL performance and browser constraints |
 | `gltf-glb-pipeline.md` | glTF/GLB delivery and Blender as production tool |
 
+## Verification convention
+
+| Tag | Meaning | Required |
+|-----|---------|----------|
+| VERIFIED | Checked by reading suitable sources, per the research template (two independent sources, at least one primary/official) | Entry in the document's source register with access date and version |
+| OBSERVED | Seen directly in a single primary source or in project files | Source named |
+| INFERRED | Derived by reasoning from other findings | Basis stated |
+| PROPOSED | Recommendation; not a decision | - |
+| ASSUMPTION | Taken as true to proceed, not checked | Flagged for verification |
+| UNVERIFIED | Not checked in this session; may be wrong or outdated | Listed in the document's claims table |
+| DEPRECATED | Known superseded information, kept for history | Replacement noted |
+
+Each document ends with a **Verification register**: a source register (name, official URL, access date, version, claim supported, status) and a table of claims requiring primary-source verification. Search-result snippets and directory listings are not sufficient for VERIFIED. URLs in the registers are the expected official locations and have **not** been opened; their status is "Not accessed". No document currently contains a VERIFIED claim. No deprecated information has been identified (not checked).
+
 ## How the technologies fit together
 
 ```mermaid
@@ -39,7 +53,9 @@ flowchart LR
 ## Do not assume 3D
 > **Type:** Recommendation. **Provenance:** PROPOSED.
 
-The existing project P-001 (COTA) uses GSAP on SVG and explicitly rejects Three.js (`04-PROJECTS/P-001-cota/technical-plan.md`). Treat 3D as a decision with a cost, evaluated in `3d-web-experience`, not as a default.
+3D is an optional strategy chosen per project requirements, never a default or a global standard. Treat it as a decision with a cost, evaluated in `3d-web-experience`.
+
+Project decisions are project-specific and must not be read as global methodology. Example of a **historical, project-specific decision**: the approved P-001 (COTA) technical plan v1.0 selected SVG + GSAP and rejected Three.js as overkill for its 2D cartographic elements (`04-PROJECTS/P-001-cota/technical-plan.md`). A more 3D-oriented direction for COTA has been discussed as **exploratory**; it is **not an approved decision** and nothing in this folder changes COTA's approved documents. Any change would have to be recorded in COTA's own decision register.
 
 ## Overlap note
 `00-SYSTEM/methodology/creative-experience-process.md` (technology table) gives one-line guidance per technology. These documents go deeper; if they diverge, the methodology document governs until reconciled.

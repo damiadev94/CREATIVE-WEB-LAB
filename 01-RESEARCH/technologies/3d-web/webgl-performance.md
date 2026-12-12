@@ -51,3 +51,22 @@ No benchmarks performed; no numeric thresholds verified.
 1. Set budgets in the technical plan before implementation.
 2. Test on a real mid-range mobile device before Gate D.
 3. Make the 3D layer removable without breaking the page.
+
+## Verification register
+
+### Source register
+| # | Source | Official URL (expected, not yet opened) | Accessed | Version/release | Claim supported | Status |
+|---|--------|------|----------|-----------------|-----------------|--------|
+| S1 | MDN WebGL best practices | https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API/WebGL_best_practices | Not accessed | TBD | Cost drivers, context loss, best practices | Not accessed |
+| S2 | Three.js manual (performance/disposal) | https://threejs.org/manual/ | Not accessed | TBD | Disposal and rendering cost guidance | Not accessed |
+| S3 | web.dev performance guidance | https://web.dev/ | Not accessed | TBD | Page load metrics and thresholds | Not accessed |
+
+### Claims requiring primary-source verification
+| ID | Claim (location) | Needs | Current tag |
+|----|------------------|-------|-------------|
+| C1 | Draw calls, overdraw, texture memory as main cost drivers (Cost drivers) | S1, S2 | UNVERIFIED |
+| C2 | WebGL context loss handling (Browser constraints) | S1 | UNVERIFIED |
+| C3 | Hidden-tab throttling behavior varies by browser (Browser constraints) | S1 | UNVERIFIED |
+| C4 | Metric thresholds used in any budget (Budgets) | S3, device testing | UNVERIFIED |
+
+Assumptions: none beyond those tagged above. Deprecated information: none identified (not checked).

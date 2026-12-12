@@ -19,6 +19,7 @@ Define how specialized agents and reusable skills extend CREATIVE-WEB-LAB withou
 | Executable skills | `.claude/skills/<name>/SKILL.md` | Claude Code skills + `references/` | Procedures |
 | Methodology | `00-SYSTEM/methodology/` | Lifecycle, processes | Process and gates |
 | Knowledge | `01-RESEARCH/`, `05-DESIGN-SYSTEMS/` | Reusable research and patterns | Technical facts |
+| Evaluation | `00-SYSTEM/agent-system/evaluations/` | Standard, benchmark registry, test cases | Whether an agent/skill is validated |
 | Legacy agent spec | `00-SYSTEM/agents/creative-web-spec-architect/AGENT.md` | Specification-architect system instructions | See agent registry |
 
 Registries describe and link; they do not copy agent or skill content. Behavior is edited only in `.claude/`.
@@ -46,6 +47,9 @@ An agent hands off by stating: what is complete, what is approved (with document
 
 ## Approval boundaries
 Agents must stop and request human approval for: creative direction choice, technology/library choice, budgets, scope changes, license ambiguity, adding or enabling any MCP, and any gate approval.
+
+## Validation
+Files existing or frontmatter parsing does not validate an agent. Validation is a recorded evaluation (`evaluations/evaluation-standard.md`). All agents and skills are currently unvalidated.
 
 ## Change control
 Adding or changing an agent or skill follows `skill-development-standard.md` and updates the registries in the same commit.

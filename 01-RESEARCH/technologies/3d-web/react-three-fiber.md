@@ -54,3 +54,23 @@ No primary-source verification; compatibility matrix not checked.
 1. Record the vanilla-vs-R3F choice as a decision in the project register.
 2. Pin versions together; verify compatibility before install.
 3. Import Drei helpers individually and justify each.
+
+## Verification register
+
+### Source register
+| # | Source | Official URL (expected, not yet opened) | Accessed | Version/release | Claim supported | Status |
+|---|--------|------|----------|-----------------|-----------------|--------|
+| S1 | React Three Fiber documentation | https://r3f.docs.pmnd.rs/ | Not accessed | TBD | R3F role, lifecycle, performance pitfalls | Not accessed |
+| S2 | Drei repository | https://github.com/pmndrs/drei | Not accessed | TBD | Drei scope and helpers | Not accessed |
+| S3 | Next.js documentation (client components) | https://nextjs.org/docs | Not accessed | TBD | Client/server component constraints | Not accessed |
+
+### Claims requiring primary-source verification
+| ID | Claim (location) | Needs | Current tag |
+|----|------------------|-------|-------------|
+| C1 | R3F is a React renderer for Three.js (Relationship) | S1 | UNVERIFIED |
+| C2 | Drei is an optional helper collection (Drei) | S2 | UNVERIFIED |
+| C3 | R3F must run in client components in the App Router; dynamic loading approach (Fit) | S1, S3 | UNVERIFIED |
+| C4 | Version compatibility between React, R3F, Drei and Three.js (Limitations) | S1, S2 | UNVERIFIED |
+| C5 | Per-frame React re-render risk (Limitations) | S1 | UNVERIFIED |
+
+Assumptions: none beyond those tagged above. Deprecated information: none identified (not checked).

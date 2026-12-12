@@ -64,6 +64,7 @@ CREATIVE-WEB-LAB and individual web projects are physically separated and mainta
 - Skills are reusable and project-independent. Project facts stay in project documents.
 - Agent and skill output is PROPOSED until a human approves it. Agents never approve gates or make consequential creative, technology or budget decisions.
 - MCP servers are governed in `00-SYSTEM/integrations/`. None is trusted by default; none may be installed or added to `.mcp.json` unless Approved in `mcp-registry.md`. Never store credentials in this repository.
+- 3D, WebGL and heavy motion are optional strategies chosen per project requirements, never global defaults. Project technical decisions (for example P-001 COTA's approved SVG + GSAP plan) are project-specific and historical until superseded in that project's own decision register; exploratory directions are not decisions.
 - External skills are not trusted by default (see `00-SYSTEM/agent-system/skill-development-standard.md`).
 
 ## How to work
